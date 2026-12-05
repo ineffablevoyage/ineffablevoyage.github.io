@@ -2,11 +2,14 @@
 
 <script lang="ts">
     import { resolve } from '$app/paths';
+
+    import background from "$lib/assets/images_vrac/ballon_goodomensfanzine_field.jpg";
 </script>
 
 <!-- <div
-  class="hero min-h-screen"
-  style="background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);"
+  class="flex-1 hero min-h-full"
+//   style="background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);"
+  style="background-image: url({background});"
 > -->
 <div
   class="flex-1 hero min-h-full"
@@ -22,7 +25,7 @@
                 <br>
                 <br>
                 <!-- <p>These two projects came into fruitions as two zines, and you can learn more about them below.</p> -->
-                <p>Learn more about our zines below !</p>
+                <p>Learn more about the zines below !</p>
                 <br>
                 <div class="flex w-full flex-col card-actions items-center">
                     <div class="divider"></div>

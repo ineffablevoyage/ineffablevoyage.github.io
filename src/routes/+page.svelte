@@ -32,7 +32,8 @@
 
     onMount(() => {
         setInterval(() => {
-                if(days > 0 || hours > 0 || minutes > 0 || seconds > 0) {
+                if((days > 0 || hours > 0 || minutes > 0 || seconds > 0)
+                    && typeof document.getElementById('days') !== "undefined") {
                     remaningTime();
                 }
         }, 1000)
@@ -43,16 +44,16 @@
 
 
 <div
-  class="flex-1 hero min-h-full"
+  class="flex-1 hero min-h-full md:h-full"
   style="background-image: url({background});"
     >
     <!-- <div class="hero-overlay"></div> -->
     <div class="hero-content text-neutral-content text-center">
 
-            <div class="card md:card-lg md:card-side bg-base-100 shadow-sm max:w-5/6">
+            <div class="card md:card-lg md:card-side bg-base-100 shadow-sm">
                 <div class="card-body items-center text-center">
                     <h2 class="card-title">Ineffable Cuisine zine</h2>
-                    <p>Comming soon.</p>
+                    <p>Coming soon.</p>
                     
                     <div class="grid auto-cols-max grid-flow-col gap-5 text-center items-center">
                         <div class="flex flex-col">
@@ -88,7 +89,7 @@
                 </div>
                 <div class="hover-3d">
                     <!-- content -->
-                    <figure class="rounded-2xl md:max-w-100">
+                    <figure class="rounded-2xl md:w-100">
                         <enhanced:img src={zine_image} alt="fanzine cover" />
                     </figure>
                     <!-- 8 empty divs needed for the 3D effect -->
