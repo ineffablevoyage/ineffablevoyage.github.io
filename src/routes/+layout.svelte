@@ -2,7 +2,7 @@
  
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '$lib/assets/images_vrac/car_ballon_icon_favicon.svg';
 	import "$lib/zine_style.css";
 
 	// const resolved = resolve("/");
@@ -86,5 +86,6 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Ineffable Voyage & Co.</title>
 </svelte:head>
 
