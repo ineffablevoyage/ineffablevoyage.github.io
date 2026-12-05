@@ -40,9 +40,6 @@
     })
 </script>
 
-<!-- TODO : Change presentation depending on screen size by using the hidden attribute in the same way as for the navbar -->
-
-
 <div
   class="flex-1 hero min-h-full md:h-full"
   style="background-image: url({background});"
@@ -55,7 +52,8 @@
                     <h2 class="card-title">Ineffable Cuisine zine</h2>
                     <p>Coming soon.</p>
                     
-                    <div class="grid auto-cols-max grid-flow-col gap-5 text-center items-center">
+                    <!-- Countdown -->
+                    <!-- <div class="grid auto-cols-max grid-flow-col gap-5 text-center items-center">
                         <div class="flex flex-col">
                             <span class="countdown font-mono text-5xl">
                             <span id="days" style="--value:{days};" aria-live="polite" >{days}</span>
@@ -80,7 +78,7 @@
                             </span>
                             sec
                         </div>
-                    </div>
+                    </div> -->
 
                     <!-- TODO : Add a "preorder button next to "learn more" for people that want to get the zine now -->
                     <div class="card-actions justify-center">

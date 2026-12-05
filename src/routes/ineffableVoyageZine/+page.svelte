@@ -22,13 +22,12 @@
 </script>
 
 <!-- TODO : Add zine informations -->
-<!-- <h1 class="text-xl text-center font-semibold">Ineffable Voyage zine</h1> -->
 
 <!-- General div for the page -->
 <div class="flex w-full flex-col items-center gap-15 mt-10 mb-10">
 
     <!-- <div class="card max-w-5/6 lg:max-w-2/3 md:card-side bg-base-200 shadow-sm"> -->
-    <div class="card w-5/6 md:max-w-1/2 md:card-side bg-base-200 shadow-sm">
+    <div class="card w-5/6 md:w-1/2 md:card-side bg-base-200 shadow-sm">
         <figure>
             <enhanced:img
             src={zine_image}
